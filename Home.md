@@ -9,6 +9,8 @@ Documentation disponible :
 - [[Formats de réponses]]
 - [[Fonctions]]
 
+## Les objets `bot` et `event` de Discord.io
+
 Les informations des messages (utilisateur, channel, message, etc...) se trouvent dans dans l'objet `event` de l'évènement *[message](https://github.com/ewauq/exobot/blob/master/libs/events/onMessage.js)*. 
 
 ```
