@@ -63,7 +63,7 @@ phrase_b.template(obj);
 
 ##randomize()
 
-Obtient aléatoirement l'élément d'un objet. L'élément peut contenir une expression commençant par # ou contenir des littéraux. Voir également : [[Formats de réponses]].
+Obtient aléatoirement l'élément d'un objet. L'élément peut contenir une expression commençant par # ou contenir des littéraux. Voir [[formats de réponses]] pour des réponses avancées.
 
 ```javascript
 var reponses = [
