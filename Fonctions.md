@@ -87,7 +87,8 @@ var reponses = [
     "#(Bonne nuit.|Au revoir.|Salut !|Bye bye.)"
 ];
 
-func.randomize(reponses); // Retourne une des trois phrase de l'objet "reponses", tout en mélangeant les groupes de mots.
+func.randomize(reponses); 
+// Retourne une des trois phrase de l'objet "reponses", tout en mélangeant les groupes de mots.
 ```
 
 L'expression `#(Salut|Bonjour|Hello|Hey)( !|.)` retournera une phrase constituée aléatoirement :
