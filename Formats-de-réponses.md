@@ -1,6 +1,6 @@
 Il est possible de former des phrases réponses de trois façons différentes.
 
-## Phrases simples
+## Phrase simple
 
 Comme son nom l'indique, c'est une phrase toute simple.
 
@@ -14,7 +14,7 @@ var reponses = [
 func.randomize(reponses); // Retourne une des trois phrases de "reponses".
 ```
 
-## Phrases littérales
+## Phrase littérale
 
 Ces phrases contiennent des littéraux (`${variable}`) qui seront remplacées par la valeur des attributs d'un objet passé en paramètre dans la fonction `template()`.
 
@@ -37,7 +37,7 @@ func.randomize(reponses).template(personne);
 // "Hello, moi c'est Jean."
 ```
 
-## Phrases expressions
+## Phrase expression
 
 La phrase expression doit être au format `#(element1|element2...)` et **sans espace**.
 
