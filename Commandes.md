@@ -1,4 +1,4 @@
-ExoBot est fourni avec deux commandes basiques ainsi qu'un exemple. Vous pouvez vous en inspirer afin de créer vos propres commandes.
+Exobot est fourni avec deux commandes basiques ainsi qu'un exemple. Vous pouvez vous en inspirer afin de créer vos propres commandes.
 
 ## Fonctionnement des commandes
 
