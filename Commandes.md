@@ -4,16 +4,4 @@ ExoBot est fourni avec deux commandes basiques ainsi qu'un exemple. Vous pouvez 
 
 Une commande est constituée d'un fichier `.js` placé dans un répertoire du même nom, le tout placé dans le répertoire `commands`.
 
-Par exemple, si je souhaite ajouter la commande `help`, j'aurais : 
-```
-exobot
-   | commands
-      | avatar
-      | example
-      | help
-         | help.js
-      | ping    
-   | libs
-    config.json
-    run.js
-```
+Par exemple, si je souhaite ajouter la commande `help`, j'irais créer dans `commands` un répertoire `help` contenant `help.js`.
