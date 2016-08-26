@@ -1,6 +1,6 @@
 Bienvenue sur la documentation d'ExoBot.
 
-Pour tout ce qui concerne les données de Discord pures (nom des utilisateurs, messages, mentions, etc..), je vous invite à consulter la [documentation de Discord.io](https://izy521.gitbooks.io/discord-io/content/) directement.
+Pour tout ce qui concerne les données de Discord pures (nom des utilisateurs, messages, mentions, etc..), je vous invite à consulter la [documentation de discord.io](https://izy521.gitbooks.io/discord-io/content/) directement.
 
 Documentation disponible :
 
@@ -9,7 +9,7 @@ Documentation disponible :
 - [[Formats de réponses]]
 - [[Fonctions]]
 
-## Les objets `bot` et `event` de Discord.io
+## Les objets `bot` et `event` de discord.io
 
 Les informations des messages (utilisateur, channel, message, etc...) se trouvent dans dans l'objet `event` de l'évènement *[message](https://github.com/ewauq/exobot/blob/master/libs/events/onMessage.js)*. 
 
