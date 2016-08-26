@@ -9,7 +9,7 @@ Documentation disponible :
 - [[Formats de réponses]]
 - [[Fonctions]]
 
-Les informations des messages (utilisateur, channel, message, etc...) se trouvent dans dans l'objet `event` de l'évènement `[message](https://github.com/ewauq/exobot/blob/master/libs/events/onMessage.js)`. 
+Les informations des messages (utilisateur, channel, message, etc...) se trouvent dans dans l'objet `event` de l'évènement *[message](https://github.com/ewauq/exobot/blob/master/libs/events/onMessage.js)*. 
 
 ```
 { t: 'MESSAGE_CREATE',
@@ -38,13 +38,13 @@ Les informations des messages (utilisateur, channel, message, etc...) se trouven
 ```
 
 
-Les informations liées au Bot (nom, ID, liste des utilisateurs, etc...) sont stockée dans l'objet `[bot](https://izy521.gitbooks.io/discord-io/content/Properties.html)`.
+Les informations liées au Bot (nom, ID, liste des utilisateurs, etc...) sont stockée dans l'objet *[bot](https://izy521.gitbooks.io/discord-io/content/Properties.html)*.
 
 ```
 DiscordClient {
   presenceStatus: 'online',
   connected: true,
-  inviteURL: 'https://discordapp.com/oauth2/authorize?client_id=218690655080153089&scope=bot',
+  inviteURL: 'https://discordapp.com/oauth2/authorize?client_id=...&scope=bot',
   connect: [Function: bound ],
   servers:
    { '218689835886444547':
