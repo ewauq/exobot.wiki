@@ -4,3 +4,4 @@ Pages disponibles :
 
 - [[Installation]]
 - [[Commandes]]
+- [[Fonctions]]
