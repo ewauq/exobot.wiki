@@ -60,11 +60,7 @@ phrase_b.template(obj);
 
 ##randomize()
 
-Obtient aléatoirement l'élément d'un objet. L'élément peut contenir une expression commençant par # (voir *Phrases expressions*).
-
-Voir également : [[Formats de réponses]].
-
-#### Phrases simples
+Obtient aléatoirement l'élément d'un objet. L'élément peut contenir une expression commençant par # ou contenir des littéraux. Voir également : [[Formats de réponses]].
 
 ```javascript
 var reponses = [
@@ -74,42 +70,4 @@ var reponses = [
 ];
 
 func.randomize(reponses); // Retourne une des trois phrase de l'objet "reponses".
-```
-
-#### Phrases expressions
-
-La phrase expression doit être au format `#(element1|element2...)` et **sans espace**.
-
-```javascript
-var reponses = [
-    "#(Salut|Bonjour|Hello|Hey)( !|.)",
-    "#(Au revoir|Salut)( et bonne nuit| fais de beaux rêves| dort bien)(.| !)",
-    "#(Bonne nuit.|Au revoir.|Salut !|Bye bye.)"
-];
-
-func.randomize(reponses); 
-// Retourne une des trois phrase de l'objet "reponses", tout 
-// en mélangeant les groupes de mots.
-```
-
-L'expression `#(Salut|Bonjour|Hello|Hey)( !|.)` retournera une phrase constituée aléatoirement :
-
-```
-Salut.
-Salut !
-Bonjour.
-Bonjour !
-Hello.
-Hello !
-Hey.
-Hey !
-```
-
-L'expression `#(Au revoir|Salut)( et bonne nuit|, fais de beaux rêves|, dors bien)(.| !)` retournera :
-
-```
-Au revoir, fais de beaux rêves.
-Au revoir et bonne nuit !
-Salut, dors bien.
-etc...
 ```
