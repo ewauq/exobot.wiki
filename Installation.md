@@ -26,20 +26,22 @@ Vous voilà en posséssion du token, gardez cette page ouverte pour le moment.
 
 #### Etape 3 : Ajouter le Bot à votre serveur
 
-Bien entendu, vous devez avoir les droits nécessaires pour pouvoir ajouter un bot sur un serveur. Pour ce faire, vous aurez besoin de cette URL :
+Bien entendu, vous devez avoir les droits nécessaires pour pouvoir ajouter un bot sur un serveur. 
+
+Pour ce faire, vous aurez besoin de cette URL :
 
 `https://discordapp.com/oauth2/authorize?client_id=client_id_ici&scope=bot&permissions=0`
 
-- Remplacez maintenant `client_id_ici` par l'ID de votre Bot, disponible dans la partie *APP DETAILS* ;
-- Sélectionnez le serveur où vous voulez ajouter le bot, puis validez.
+- Remplacez `client_id_ici` par l'ID de votre Bot, disponible dans la partie *APP DETAILS* ;
+- Sélectionnez le serveur où vous voulez ajouter le Bot, puis validez.
 
 Le Bot est maintenant ajouté au serveur.
 
 #### Etape 4 : Lancer le bot
 
-Vous aurez besoin d'installer le module `discord.io` pour pouvoir utiliser le exobot.
+Vous aurez besoin d'installer le module `discord.io` pour pouvoir utiliser Exobot.
 
-- [Téléchargez exobot](https://github.com/ewauq/exobot/archive/master.zip) et dézippez son contenu où vous le souhaitez ;
+- [Téléchargez exobot](https://github.com/ewauq/exobot/archive/master.zip) et dézippez son contenu où vous le souhaitez (ou clonez-le si vous savez le faire) ;
 - Ouvrez l'invite de commande ou le terminal de votre OS ;
 - Rendez vous à la racine du répertoire d'exobot que vous venez de dézipper ;
 ```
