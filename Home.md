@@ -1,1 +1,5 @@
-Welcome to the exobot wiki!
+Bienvenue sur la documentation d'ExoBot.
+
+Pages disponibles :
+
+- [[Installation]]
