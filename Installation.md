@@ -43,7 +43,7 @@ Vous aurez besoin d'installer le module `discord.io` pour pouvoir utiliser Exobo
 
 - [Téléchargez exobot](https://github.com/ewauq/exobot/archive/master.zip) et dézippez son contenu où vous le souhaitez (ou clonez-le) ;
 - Ouvrez l'invite de commande ou le terminal de votre OS ;
-- Rendez vous à la racine du répertoire d'exobot que vous venez de dézipper ;
+- Rendez vous à la racine du répertoire d'exobot tout juste téléchargé ;
 ```
 cd /chemin/de/exobot
 ```
