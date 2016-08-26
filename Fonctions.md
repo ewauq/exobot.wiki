@@ -13,9 +13,11 @@ Retourne si une chaîne de caractères est une commande ou non. Le préfixe de l
 // en considérant que "command_prefix" = "/"
 var a = "/ping";
 var b = "hello world";
+var c = "~ping";
 
 a.isCommand(); // Retourne true
 b.isCommand(); // Retourne false
+c.isCommand(); // Retourne false
 ```
 
 ##str.in()
