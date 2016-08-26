@@ -7,14 +7,14 @@ var func = require('../../libs/functions.js');
 ```
 
 ##str.isCommand()
-Retourne si une chaîne de caractères est une commande ou non. Le préfixe de la commande est paramétrable dans le fichier [config.json](https://github.com/ewauq/exobot/blob/master/config.json) au paramètre `command_prefix`.
+Retourne si une chaîne de caractères est une commande ou non. Le préfixe de la commande est paramétrable dans le fichier [config.json](https://github.com/ewauq/exobot/blob/master/config.json) à l'attribut `command_prefix`.
 
 ```javascript
 var a = "/ping";
 var b = "hello world";
 
-a.isCommand() // Retourne true
-b.isCommand() // Retourne false
+a.isCommand(); // Retourne true
+b.isCommand(); // Retourne false
 ```
 
 ##str.in()
@@ -39,7 +39,7 @@ c.in(obj); // Retourne false
 
 Retourne la chaîne de caractères après avoir cherché et remplacé les littéraux par la valeur des attributs de l'objet passé en paramètre.
 
-Les noms des attributs doivent être les mêmes que les noms des littéraux à remplacer. Si un littéral n'est pas trouvé, il est laissé tel quel dans la phrase (voir phrase_b).
+Les noms des attributs doivent être les mêmes que les noms des littéraux à remplacer. Si un littéral n'est pas trouvé, il est laissé tel quel dans la phrase (voir `phrase_b`).
 
 ```javascript
 var obj = {
