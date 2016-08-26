@@ -10,6 +10,7 @@ var func = require('../../libs/functions.js');
 Retourne si une chaîne de caractères est une commande ou non. Le préfixe de la commande est paramétrable dans le fichier [config.json](https://github.com/ewauq/exobot/blob/master/config.json) à l'attribut `command_prefix`.
 
 ```javascript
+// en considérant que "command_prefix" = "/"
 var a = "/ping";
 var b = "hello world";
 
