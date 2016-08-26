@@ -39,7 +39,7 @@ c.in(obj); // Retourne false
 
 Retourne la chaîne de caractères après avoir cherché et remplacé les littéraux par la valeur des attributs de l'objet passé en paramètre.
 
-Les noms des attributs doivent être les mêmes que les noms des littéraux à remplacer.
+Les noms des attributs doivent être les mêmes que les noms des littéraux à remplacer. Si un littéral n'est pas trouvé, il est laissé tel quel dans la phrase (voir phrase_b).
 
 ```javascript
 var obj = {
@@ -50,8 +50,11 @@ var obj = {
 var phrase_a = "Bonjour, je m'appelle ${name}, j'ai ${age} ans.";
 var phrase_b = "Bonjour, je m'appelle ${name}, j'ai ${age} ans et je suis un ${gender}.";
 
-phrase_a.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
-phrase_b.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans et je suis un ${gender}"
+phrase_a.template(obj); 
+// Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
+
+phrase_b.template(obj); 
+// Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans et je suis un ${gender}"
 ```
 
 ##randomize()
