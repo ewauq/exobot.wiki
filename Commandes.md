@@ -33,7 +33,7 @@ var triggers = [
     "help",
     "infos",
     "info"
-]
+];
 ```
 
 **Attention : les triggers doivent impérativement être exportés si vous voulez que le bot puisse faire la correspondance !** Cela permet de récupérer les triggers depuis le fichier `command.js`. 
@@ -54,7 +54,7 @@ La réponse peut être une phrase simple, une expression ou une phrase littéral
 ```javascript
 var responses = [
     "Bonjour, je suis un bot ! Voici les commandes disponible : ..."
-]
+];
 ```
 
 
