@@ -6,7 +6,7 @@ Une commande est constituée d'un fichier `.js` placé dans un répertoire du m�
 
 Lorsqu'un commande est envoyée par un utilisateur, le répertoire `commands` est entièrement scanné, à la recherche de la commande dont un des *triggers* correspond à la commande envoyée.
 
-La commande `[https://github.com/ewauq/exobot/blob/master/commands/example/example.js](example)` est documentée et prête à être modifiée pour la création d'une nouvelle commande.
+La commande `[example](https://github.com/ewauq/exobot/blob/master/commands/example/example.js)` est documentée et prête à être modifiée pour la création d'une nouvelle commande.
 
 
 
