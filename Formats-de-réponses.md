@@ -44,7 +44,7 @@ La phrase expression doit être au format `#(element1|element2...)` et **sans es
 ```javascript
 var reponses = [
     "#(Salut|Bonjour|Hello|Hey)( !|.)",
-    "#(Au revoir|Salut)( et bonne nuit| fais de beaux rêves| dort bien)(.| !)",
+    "#(Au revoir|Salut)( et bonne nuit|, fais de beaux rêves|, dors bien)(.| !)",
     "#(Bonne nuit.|Au revoir.|Salut !|Bye bye.)"
 ];
 
