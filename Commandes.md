@@ -20,12 +20,13 @@ Dupliquez simplement le répertoire `example` ainsi que son script. Prenez soin 
 
 #### Etape 2 : Modifier les triggers
 
-Les triggers sont les mots qui vont permettre le déclenchement de la commande. Vous pouvez en ajouter autant que vous le souhaitez. **Un trigger doit être unique. Il ne doit pas être utilisé pour une autre commande.**
+Les triggers sont les mots qui vont permettre le déclenchement de la commande. Vous pouvez en ajouter autant que vous le souhaitez. 
+
+**Un trigger doit être unique. Il ne doit pas être utilisé pour une autre commande.**
 
 Vous pouvez ajouter plusieurs orthographes possibles, cela facilitera l'utilisation de la commande.
 
 ```javascript
-
 var triggers = [
     "help",
     "infos",
@@ -33,7 +34,7 @@ var triggers = [
 ]
 ```
 
-** Attention : les triggers doivent impérativement être exportés si vous voulez que le bot puisse faire la correspondance !** Cela permet de récupérer les triggers depuis un autre fichier `.js`. 
+**Attention : les triggers doivent impérativement être exportés si vous voulez que le bot puisse faire la correspondance !** Cela permet de récupérer les triggers depuis un autre fichier `.js`. 
 
 ```javascript
 exports.triggers = triggers;
