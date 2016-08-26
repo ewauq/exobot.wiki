@@ -37,7 +37,7 @@ c.in(obj); // Retourne false
 
 ##str.template()
 
-Retourne la chaîne de caractères après avoir cherché et remplacé les [[littéraux]] par la valeur des attributs de l'objet passé en paramètre.
+Retourne la chaîne de caractères après avoir cherché et remplacé les littéraux par la valeur des attributs de l'objet passé en paramètre.
 
 Les noms des attributs doivent être les mêmes que les noms des littéraux à remplacer.
 
@@ -55,6 +55,8 @@ phrase.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
 ##randomize()
 
 Obtient l'élément d'un objet aléatoirement. L'objet peut contenir une expression commençant par #.
+
+Voir également : [[Formats de réponses]].
 
 #### Phrases simples
 
