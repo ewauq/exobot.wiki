@@ -14,9 +14,11 @@ La commande *[example](https://github.com/ewauq/exobot/blob/master/commands/exam
 
 Prenons comme exemple l'ajout d'une commande `help`.
 
+
 #### Etape 1 : Créer le répertoire et son fichier .js
 
 Dupliquez simplement le répertoire `example` ainsi que son script. Prenez soin de bien modifier les noms `example` avec le nom de votre nouvelle commande, ici `help`.
+
 
 #### Etape 2 : Modifier les triggers
 
@@ -42,6 +44,7 @@ exports.triggers = triggers;
 
 Si vous avez d'autres données à exporter du fichier commande, utilisez `exports`.
 
+
 #### Etape 3 : Modifier les réponses
 
 Notre commande exemple `help` n'a besoin que d'une seule réponse : le message d'aide.
@@ -53,6 +56,7 @@ var responses = [
     "Bonjour, je suis un bot ! Voici les commandes disponible : ..."
 ]
 ```
+
 
 #### Etape 4 : Le script de la commande
 
@@ -84,6 +88,7 @@ try {
     this.output = func.randomize(responses); 
 }
 ```
+
 
 ## Supprimer une commande
 
