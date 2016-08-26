@@ -94,10 +94,10 @@ func.randomize(reponses);
 
 L'expression `#(Salut|Bonjour|Hello|Hey)( !|.)` retournera une phrase constituée aléatoirement :
 
-`
+```
 Salut.
 Bonjour.
 Bonjour !
 Hello.
 Hey !
-`
+```
