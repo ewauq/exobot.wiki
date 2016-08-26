@@ -16,7 +16,7 @@ Prenons comme exemple l'ajout d'une commande `help`.
 
 #### Etape 1 : Créer le répertoire et son fichier .js
 
-Dupliquez simplement le répertoire `example` ainsi que son script. Prenez soin de bien modifier les noms `example` avec le nom de votre nouvelle commande (`help` pour l'exemple).
+Dupliquez simplement le répertoire `example` ainsi que son script. Prenez soin de bien modifier les noms `example` avec le nom de votre nouvelle commande, ici `help`.
 
 #### Etape 2 : Modifier les triggers
 
