@@ -1,5 +1,11 @@
 ExoBot fournit quelques fonctions utiles facilitant le développement de Bots.
 
+N'oubliez pas d'appeler la librairie de fonctions :
+
+```javascript
+var func = require('../../libs/functions.js');
+```
+
 ##str.isCommand()
 Retourne si une chaîne de caractères est une commande ou non. Le préfixe de la commande est paramétrable dans le fichier [config.json](https://github.com/ewauq/exobot/blob/master/config.json) au paramètre `command_prefix`.
 
@@ -27,5 +33,33 @@ var c = "world!";
 a.in(obj); // Retourne false
 b.in(obj); // Retourne true
 c.in(obj); // Retourne false
+```
 
+##str.template()
+
+Retourne la chaîne de caractères après avoir cherché et remplacé les [[littéraux]] par la valeur des attributs de l'objet passé en paramètre.
+
+Les noms des attributs doivent être les mêmes que les noms des littéraux à remplacer.
+
+```javascript
+var obj = {
+    name: "Jean",
+    age: "25"
+};
+
+var phrase = "Bonjour, je m'appelle ${name}, j'ai ${age} ans.";
+
+phrase.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
+```
+
+##randomize()
+
+```javascript
+var reponses = [
+    "Hello, je suis un bot !",
+    "Salut, moi je suis un bot !",
+    "Je suis un bot, bonjour."
+];
+
+func.randomize(reponses); // Retourne une des trois phrase de l'objet "reponses".
 ```
