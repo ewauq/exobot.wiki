@@ -1,4 +1,4 @@
-ExoBot fournit quelques fonctions utiles facilitant le développement de Bots.
+Exobot fournit quelques fonctions utiles facilitant le développement de Bots.
 
 N'oubliez pas d'appeler la librairie de fonctions :
 
