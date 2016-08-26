@@ -54,7 +54,8 @@ phrase_a.template(obj);
 // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
 
 phrase_b.template(obj); 
-// Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans et je suis un ${gender}"
+// Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans et je suis un ${gender}." 
+// Le littéral n'est pas remplacé.
 ```
 
 ##randomize()
