@@ -34,7 +34,7 @@ var triggers = [
 ]
 ```
 
-**Attention : les triggers doivent impérativement être exportés si vous voulez que le bot puisse faire la correspondance !** Cela permet de récupérer les triggers depuis un autre fichier `.js`. 
+**Attention : les triggers doivent impérativement être exportés si vous voulez que le bot puisse faire la correspondance !** Cela permet de récupérer les triggers depuis le fichier `command.js`. 
 
 ```javascript
 exports.triggers = triggers;
