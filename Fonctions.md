@@ -47,9 +47,11 @@ var obj = {
     age: "25"
 };
 
-var phrase = "Bonjour, je m'appelle ${name}, j'ai ${age} ans.";
+var phrase_a = "Bonjour, je m'appelle ${name}, j'ai ${age} ans.";
+var phrase_b = "Bonjour, je m'appelle ${name}, j'ai ${age} ans et je suis un ${gender}.";
 
-phrase.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
+phrase_a.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans."
+phrase_b.template(obj); // Retourne "Bonjour, je m'appelle Jean, j'ai 25 ans et je suis un ${gender}"
 ```
 
 ##randomize()
